@@ -36,3 +36,32 @@
     transform: rotate(360deg);
   }
 }
+
+
+.login-bg-container{
+  background-image: url("./accets/LoginBg.jpg");
+  background-size: cover;
+}
+
+.home-bg-container{
+  background-image: url("./accets/HomeBg.jpg");
+    background-size: cover;
+}
+
+.cart-bg-container{
+  background-image: url("./accets/CartBg.jpg");
+    background-size: cover;
+    height: 100vh;
+}
+
+.productDe-bg-container{
+  background-image: url("./accets/ProductDetBG.jpg");
+    height: 100vh;
+    background-size: cover;
+}
+
+.not-found-bg{
+  background-image: url("./accets/NotFounBg.jpg");
+  height: 100vh;
+    background-size: cover;
+}
